@@ -9,7 +9,7 @@
 </div>
 
 <div align=center>
-  
+
 ![GitHub Release](https://img.shields.io/github/v/release/MidenTheDev/NouveauEnchantingV2?style=for-the-badge&label=Latest%20Release&color=00B324&link=https%3A%2F%2Fmodrinth.com%2Fplugin%2Fnouveau-enchanting%2Fversions)
 ![GitHub Release](https://img.shields.io/github/v/release/MidenTheDev/NouveauEnchantingV2?include_prereleases&style=for-the-badge&label=Latest%20Pre-Release&color=E38F27)
 ![Static Badge](https://img.shields.io/badge/Requires%20Version-26.1%2B-GREEN?style=for-the-badge)
@@ -26,7 +26,7 @@ For example, to add Sharpness 1 to a sword, you go to the enchanting table with 
 
 This all comes complete with a GUI that (optionally) replaces the vanilla Enchanting Table with an item previewing the level and material cost of every enchant you try to apply. With a default configuration, it looks like this:
 
-![](https://github.com/MidenTheDev/NouveauEnchantingV2/blob/master/page_resources/enchanting_demo.gif)
+![https://github.com/MidenTheDev/NouveauEnchantingV2/blob/master/page_resources/enchanting_demo.gif](https://github.com/MidenTheDev/NouveauEnchantingV2/blob/master/page_resources/enchanting_demo.gif?raw=true)
 
 Everything in the plugin is configurable via the materials.yml file and you can make any material correspond to any enchantment. You can even use custom materials added by other plugins! Here is a list of common plugins and whether or not Nouveau Enchanting supports them:
 
@@ -94,7 +94,7 @@ None of the above features are currently implemented in the plugin, but are plan
 ## ❓ FAQ:
 
 #### Q:  I Need Help! X Isn't working!
-**A: **Check the relevant Wiki page. If the Wiki isn't helpful or you otherwise don't understand, join the Discord Server and ask for support there. (Discord W.I.P)
+**A:** Check the relevant Wiki page. If the Wiki isn't helpful or you otherwise don't understand, join the Discord Server and ask for support there. (Discord W.I.P)
 
 #### Q: Why does this plugin only support Paper and not Spigot?
 **A:** This plugin makes extensive use of Paper's api, even using features that are still considered experiemental and not officially supported. To make a plugin that achieves the same result using Spigot, while possible, would be a massive undertaking and would be a lot laggier than this plugin is currently on Paper.
