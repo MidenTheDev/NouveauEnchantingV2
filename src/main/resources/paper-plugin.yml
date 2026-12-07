@@ -1,7 +1,7 @@
 name: NouveauEnchanting
 version: '${version}'
 main: us.to.midensthings.nouveauEnchanting.NouveauEnchanting
-api-version: '26.1.2'
+api-version: '26.4'
 bootstrapper: us.to.midensthings.nouveauEnchanting.NouveauEnchantingBootstrapper
 folia-supported: true
 
