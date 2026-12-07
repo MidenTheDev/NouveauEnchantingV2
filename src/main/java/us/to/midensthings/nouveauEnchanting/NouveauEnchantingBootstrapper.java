@@ -246,7 +246,7 @@ public class NouveauEnchantingBootstrapper implements PluginBootstrap {
         // the enchantment registry is locked, and the threads reading the other enchants' exclusive_set wait on that lock
         // while holding the tag lookup's lock.
         vanillaEnchantSettings.forEach((key, settings) ->
-                context.getLifecycleManager().registerEventHandler(RegistryEvents.ENCHANTMENT.entryAdd()
+                context.getLifecycleManager().registerEventHandler(RegistryEvents.entryAdd(RegistryKey.ENCHANTMENT)
                         .newHandler(event -> applySettings(event.builder(), withoutDatapackConflicts(key, settings), event::getOrCreateTag))
                         // Filter for this specific enchant
                         .filter(RegistryKey.ENCHANTMENT.typedKey(key))));
@@ -254,14 +254,14 @@ public class NouveauEnchantingBootstrapper implements PluginBootstrap {
         customEnchantSettings.forEach((key, settings) -> {
             if (definedInDatapack.contains(key)) {
                 // The datapack adds the enchant, so its settings are applied the same way as for vanilla enchants
-                context.getLifecycleManager().registerEventHandler(RegistryEvents.ENCHANTMENT.entryAdd()
+                context.getLifecycleManager().registerEventHandler(RegistryEvents.entryAdd(RegistryKey.ENCHANTMENT)
                         .newHandler(event -> applySettings(event.builder(), withoutDatapackConflicts(key, settings), event::getOrCreateTag))
                         .filter(RegistryKey.ENCHANTMENT.typedKey(key)));
             }
         });
 
         // Custom enchants that aren't in the datapack (it's turned off or couldn't be made) are added directly, without effects
-        context.getLifecycleManager().registerEventHandler(RegistryEvents.ENCHANTMENT.compose().newHandler(event ->
+        context.getLifecycleManager().registerEventHandler(RegistryEvents.compose(RegistryKey.ENCHANTMENT).newHandler(event ->
                  customEnchantSettings.forEach((key, settings) -> {
                      if (!definedInDatapack.contains(key)) {
                          event.registry().register(RegistryKey.ENCHANTMENT.typedKey(key),
